@@ -52,7 +52,7 @@ header{text-align:center;margin-bottom:34px}
   opacity:0;transform:translateY(18px);animation:in .6s forwards;
 }
 .card:nth-child(1){animation-delay:.05s}.card:nth-child(2){animation-delay:.15s}.card:nth-child(3){animation-delay:.25s}
-.card:nth-child(4){animation-delay:.35s}.card:nth-child(5){animation-delay:.45s}
+.card:nth-child(4){animation-delay:.35s}.card:nth-child(5){animation-delay:.45s}.card:nth-child(6){animation-delay:.55s}
 @keyframes in{to{opacity:1;transform:none}}
 .card::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.12),transparent 70%);
   transform:translateX(-120%);transition:transform .7s}
@@ -98,11 +98,16 @@ footer strong{color:var(--txt)}
     <div class="avatar" id="avatar" role="button" aria-label="Saludar" tabindex="0">🧑‍⚕️</div>
     <h1 class="brand">HGW</h1>
     <p class="hello" id="hello">¡Hola! 👋 Bienvenido</p>
-    <p class="sub">Elige una herramienta y empieza ahora. Todo está pensado para ayudarte a emprender mejor y crecer tu negocio. 🌱</p>
+    <p class="sub">Elige una herramienta y empieza ahora. Todo está pensado para ayudarte a vivir mejor y crecer tu negocio. 🌱</p>
     <div class="bubble" id="bubble">Toca una tarjeta para comenzar ✨</div>
   </header>
 
   <section class="grid" aria-label="Herramientas">
+    <a class="card" style="--c:#ff6b81" data-msg="¿Aceptas el reto? Descubre cuánto vale tu hora ⏱️" href="https://empredereto.vercel.app/" target="_blank" rel="noopener">
+      <div class="ico">⏱️</div>
+      <div class="txt"><h2>TE RETO A SABER CUÁNTO GANAS POR HORA EN TU TRABAJO</h2><p>Haz el cálculo y descubre cuánto vale realmente tu tiempo.</p><span class="tag">🔥 Reto</span></div>
+      <div class="go">➜</div>
+    </a>
     <a class="card" style="--c:#ffd166" data-msg="¡Aprende jugando y domina el plan! 🎮" href="https://juego-del-plan-2.vercel.app/" target="_blank" rel="noopener">
       <div class="ico">🎮</div>
       <div class="txt"><h2>APRENDE EL PLAN DE COMPENSACIÓN</h2><p>Un juego divertido para entender cómo ganar con HGW.</p><span class="tag">💰 Negocio</span></div>
